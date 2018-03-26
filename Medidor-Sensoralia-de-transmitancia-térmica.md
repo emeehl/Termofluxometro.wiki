@@ -30,5 +30,7 @@ Cada un dos sensores (exterior e interior) está constituído por un módulo ESP
 
 <p align="center">[[images/sensor.temperatura.exterior.detalle.jpg]]</p>
 
+A seguinte fotografía mostra a Raspberry que xestiona a conexión WiFi así como os datos proporcionados polos sensores interior e exterior. A RaspberryPi está preparada para (a) conectarse á rede mediante cable ethernet, en caso de existir, (b) xerar unha rede WiFi para por a disposición dos sensores exteriores e (c) xestionar os datos de temperatura. O script que xestiona a recepción e emisión de datos está dispoñible neste repositorio GitHub.
 
+<p align="center">[[images/Raspi.montada.co.alimentador.lipo.lado.esquerdo.cerca.jpg]]</p>
 
