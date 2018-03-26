@@ -28,4 +28,4 @@ Na fotografía seguinte obsérvanse os sensores de temperatura DS18b20 conectado
 
 Cada un dos sensores (exterior e interior) está constituído por un módulo ESP8266 conectado a un ou varios sensores de temperatura e programado de xeito que se conecte á rede WiFi proporcionada pola RaspberryPi para a transmisión das temperaturas. Os scripts do módulo ESP8266 están dispoñibles neste repositorio de GitHub.
 
-<p align="center"><img src="https://drive.google.com/open?id=1sE0oO3US1pU09pQ2eWvQVigT9v927yhT"></p>
+<p align="center"><img src="https://drive.google.com/file/d/1sE0oO3US1pU09pQ2eWvQVigT9v927yhT/view?usp=sharing"></p>
