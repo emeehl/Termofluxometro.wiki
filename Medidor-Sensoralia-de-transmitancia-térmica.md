@@ -5,7 +5,7 @@ En edificacións xa construídas e particularmente nas construídas nos anos 70 
 
 Se consideramos o caso simple dunha parede exterior como a da figura, existe un fluxo de calor por unidade de área dende o interior ao exterior. No rexime estacionario, o fluxo que chega á superficie interior é igual ao que atravesa a parede. Para calcular o fluxo que chega á superficie interior é preciso ter a diferencia de temperaturas interiores e o coeficiente de convección interior que facilita o CTE:
 
-<center>![Eq.Fluxo.interior](http://latex.codecogs.com/gif.latex?%5Cinline%20Q/A%20%3D%20%28T_%7Bi%7D%20-%20T_%7Bsi%7D%29%20%5Ccdot%20h_%7Bci%7D)</center>
+<p align="center">![Eq.Fluxo.interior](http://latex.codecogs.com/gif.latex?%5Cinline%20Q/A%20%3D%20%28T_%7Bi%7D%20-%20T_%7Bsi%7D%29%20%5Ccdot%20h_%7Bci%7D)</p>
 
 O fluxo que atravesa a parede depende do coeficiente de transmisión térmica e a diferencia de temperaturas entre o interior e o exterior:
 
