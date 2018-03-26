@@ -6,6 +6,6 @@ O instrumento mide varias temperaturas dentro e fora da edificación a fin de ca
 
 ### Índice:
 1. [Transmitancia térmica - Que é?](https://github.com/emeehl/Termofluxometro/wiki/Que-%C3%A9-a-transmitancia-t%C3%A9rmica%3F)
-1. Medidor Sensoralia de transmitancia térmica
+1. [Medidor Sensoralia de transmitancia térmica](https://github.com/emeehl/Termofluxometro/wiki/Medidor-Sensoralia-de-transmitancia-t%C3%A9rmica)
 1. Uso do medidor de transmitancia térmica
 1. Configurar a tablet para recibir datos de medición
