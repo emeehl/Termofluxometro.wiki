@@ -19,3 +19,11 @@ Para asegurarnos que a medición é correcta e estamos o máis cerca posible dun
 
 <p align="center"><img src="https://www.construction21.org/espana/data/sources/users/11/images/diagrama-variables.jpg"></p>
 
+
+###Termofluxómetro sensoralia.
+
+O noso medidor de transmitancia térmica está integramente realizado con HW e SW libre. A escolla feita para desenvolvelo foi (a) un ordenador RaspberryPi que actúa como receptor de datos e que en base aos mesmos, calcula o valor-U, (b) varios sensores de temperatura DS18b20 e (c) polo menos dous módulos ESP8266 que recollen os valores de temperatura e os envían por WiFi á RaspberryPi.
+
+Na fotografía seguinte obsérvanse os sensores de temperatura DS18b20 conectados a un dos módulos ESP8266. Este módulo é un microchip de baixo custo que implementa toda a pila do protocolo TCP/IP e que pode ser programado en varias linguaxes de programación, entre elas o C de Arduíno. Este microchip está sendo moi empregado en dispositivos de Internet das Cousas (IdT ou IoT polas súas siglas en inglés) polo seu pequeno tamaño, facilidade de programación e baixo prezo. Existen diversos encapsulados do microchip para flexibilizar o seu uso en todo tipo de aplicacións.
+
+Cada un dos sensores (exterior e interior) está constituído por un módulo ESP8266 conectado a un ou varios sensores de temperatura e programado de xeito que se conecte á rede WiFi proporcionada pola RaspberryPi para a transmisión das temperaturas. Os scripts do módulo ESP8266 están dispoñibles neste repositorio de GitHub.
