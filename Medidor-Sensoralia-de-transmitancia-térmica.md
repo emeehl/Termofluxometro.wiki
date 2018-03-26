@@ -34,3 +34,5 @@ A seguinte fotografía mostra a Raspberry que xestiona a conexión WiFi así com
 
 <p align="center">[[images/Raspi.montada.co.alimentador.lipo.lado.esquerdo.cerca.jpg]]</p>
 
+A RaspberryPi envía periodicamente (cada 10 minutos por defecto) os valores-U calculados a [esta](https://thingspeak.com/channels/254433) canle de ThingSpeak a fin de observar como evoluciona o valor-U ao longo do tempo e valorar a variación da transmitancia. Do mesmo xeito, a RaspberryPi ten instalado un servidor MQTT que permite enviar mensaxes a outros dispositivos como táblets ou teléfonos. Pódese observar na seguinte imaxe un exemplo de aplicación que recibe valores-U cada minuto e cada dez minutos. Este exemplo permite tamén interactuar coa Raspberry, a fin de empezar a medir ou parar cando o operador do dispositivo desexe.
+
