@@ -9,6 +9,7 @@ conectar á rede eléctrica ou mediante unha batería externa, como é o noso ca
 
 O software que acompaña ao sistema operativo inicia automaticamente un script que se encarga de recibir as temperaturas enviadas polos sensores, así como xestionar os resultados e comunicarse con outros dispositivos externos. Non é preciso facer nada máis na Raspberry que asegurarse de que ten a SD e encender. Se fose preciso interarctuar con ela, pódese facer tanto por SSH como cun cliente VNC no enderezo 192.168.1.1 da rede que xenera, que por defecto ten o SSID RaspiWiFi.
 
-### Conectar os sensores de temperatura.
+###  Conectar os sensores de temperatura.
+
 Cada sensor de temperatura está formado por un microchip ESP8266 conectado a unha batería lipo mediante un regulador de carga. Na seguinte imaxe móstranse dous destes sensores desmontados (por un lado o microchipo e por outro o regulador xunto coa batería).
 
