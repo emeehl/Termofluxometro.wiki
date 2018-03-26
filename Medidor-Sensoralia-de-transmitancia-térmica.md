@@ -9,14 +9,13 @@ Se consideramos o caso simple dunha parede exterior como a da figura, existe un 
 
 O fluxo que atravesa a parede depende do coeficiente de transmisión térmica e a diferencia de temperaturas entre o interior e o exterior:
 
-![Eq.Fluxo.exterior](http://latex.codecogs.com/gif.latex?%5Cinline%20Q/A%20%3D%20%28T_%7Bi%7D%20-%20T_%7Be%7D%29%20%5Ccdot%20U)
+<p align="center"><img src="http://latex.codecogs.com/gif.latex?%5Cinline%20Q/A%20%3D%20%28T_%7Bi%7D%20-%20T_%7Be%7D%29%20%5Ccdot%20U"></p>
 
 Idealmente, no rexime estacionario, os fluxos de calor que chegan á cara interior da parede e que atravesan á mesma, son iguais. Polo tanto, ao igualar ambas expresións e despexar, podemos obter o U-valor:
 
-![Eq.U.valor](http://latex.codecogs.com/gif.latex?%5Cinline%20%5CLARGE%20U%20%3D%20%5Cfrac%20%7BT_i%20-%20T_%7Bsi%7D%7D%20%7BT_i%20-%20T_e%7D%20%5Ccdot%20h_%7Bci%7D)
+<p align="center"><img src="http://latex.codecogs.com/gif.latex?%5Cinline%20%5CLARGE%20U%20%3D%20%5Cfrac%20%7BT_i%20-%20T_%7Bsi%7D%7D%20%7BT_i%20-%20T_e%7D%20%5Ccdot%20h_%7Bci%7D"></p>
 
 Para asegurarnos que a medición é correcta e estamos o máis cerca posible dunha situación estacionaria, debemos tomar só valores cando a diferencia entre as temperaturas exterior e interior (ambiente) sexa maior de 15 ºC e ao longo dun número suficiente de horas. Os valores tomados cando da diferencia de temperaturas é inferior aos 15 ºC, débense desbotar.
 
-![Esquema.fluxos.calor](https://www.construction21.org/espana/data/sources/users/11/images/diagrama-variables.jpg)
-
+<p align="center"><img src="https://www.construction21.org/espana/data/sources/users/11/images/diagrama-variables.jpg"></p>
 
