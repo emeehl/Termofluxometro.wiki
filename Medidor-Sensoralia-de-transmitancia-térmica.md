@@ -20,7 +20,7 @@ Para asegurarnos que a medición é correcta e estamos o máis cerca posible dun
 <p align="center"><img src="https://www.construction21.org/espana/data/sources/users/11/images/diagrama-variables.jpg"></p>
 
 
-###Termofluxómetro sensoralia.
+### Termofluxómetro sensoralia.
 
 O noso medidor de transmitancia térmica está integramente realizado con HW e SW libre. A escolla feita para desenvolvelo foi (a) un ordenador RaspberryPi que actúa como receptor de datos e que en base aos mesmos, calcula o valor-U, (b) varios sensores de temperatura DS18b20 e (c) polo menos dous módulos ESP8266 que recollen os valores de temperatura e os envían por WiFi á RaspberryPi.
 
