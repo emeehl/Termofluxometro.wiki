@@ -59,6 +59,7 @@ Imos configurar MQTT Dash para recibir temperaturas e valores de transmitancia, 
 Este vai ser un botón que se activará ou desactivará ao pulsar. Seleccionaremos por tanto 'switch/botton' no tipo de elemento. A continuación accederemos a un novo menú, no que configuraremos tanto co canal ao que accede, como as accións que realiza o botón. As dúas imaxes seguintes son autoexplicativas. Non debemos esquecer gardar os cambios ao rematar.
 
 <p align="center">[[images/Boton.on.of.canal.jpg]]</p>
+
 <p align="center">[[images/Boton.on.of.ordes.jpg]]</p>
 
 
