@@ -59,10 +59,16 @@ Imos configurar MQTT Dash para recibir temperaturas e valores de transmitancia, 
 Este vai ser un botón que se activará ou desactivará ao pulsar. Seleccionaremos por tanto 'switch/botton' no tipo de elemento. A continuación accederemos a un novo menú, no que configuraremos tanto co canal ao que accede, como as accións que realiza o botón. As dúas imaxes seguintes son autoexplicativas. Non debemos esquecer gardar os cambios ao rematar.
 
 <p align="center">[[images/Boton.on.off.canal.jpg]]</p>
-
 <p align="center">[[images/Boton.on.off.ordes.jpg]]</p>
 
+#### Configuracion de recepción de temperaturas
 
+Imos configurar agora os dous paneis superiores da pantalla principal. Os que na imaxe xeral aparecen na parte superior e en cores azul e laranxa. Estes dos paneis mostran os valores de temperatura ambiente (exterior e interior) conforme se van recibindo dos sensores. Para crealos, en ambos casos engadimos un novo elemento á aplicación (esquina superior dereita, icono dos tres puntos verticais e seleccionar 'add'), nesta ocasión será do tipo 'text', xa que non disporá de interactividade. Só mostra información.
+
+Para configurar a recepción de temperaturas ambiente tanto exterior como interior, debemos poñer a escoitar cada panel nos canais 'emeehl/transmitancia/SensorExterior/Ambiente' e 'emeehl/transmitancia/SensorInterior/Ambiente', tal como se mostra nas seguintes imaxes. Seleccionamos a cor na que queremos mostrar o texto e gardamos.
+
+<p align="center">[[images/Temp.exterior.jpg]]</p>
+<p align="center">[[images/Temp.interior.jpg]]</p>
 
 
 
