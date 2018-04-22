@@ -48,13 +48,9 @@ O resto das opcións podémolas deixar por defecto. Podemos decidir neste moment
 
 Finalmente pulsamos no icono de gardar configuración (imaxe dun disquete) e xa podemos empezar a configurar os botóns dentro do noso canal.
 
+### Configurar botón de encendido/pausa
 
-
-
-
-
-<p align="right">[[images/Configuracion.acceso.ao.canal.jpg]]</p>
-
+Para configurar 
 
 
 
