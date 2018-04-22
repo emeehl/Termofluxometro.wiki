@@ -40,11 +40,11 @@ Ao abrir MQTT Das por primeira vez aparécenos unha pantalla en negro con dous b
 * Address: 192.168.3.1
 * Port: 1883 (deixamos o que está por defecto)
 
-[[images/Configuracion.acceso.ao.canal.superior.jpg]
+<p align="center">[[images/Configuracion.acceso.ao.canal.superior.jpg]]</p>
 
 O resto das opcións podémolas deixar por defecto. Podemos decidir neste momento o tamaño dos pulsadores que imos ter na nosa aplicación, ou ben deixalo para máis adiante. En calquera caso é seleccionar entre 'small', 'medium' e 'large' entre as tres opcións que nos aparecen na parte de abaixo da pantalla. A nosa recomendación en canto a tamaño é 'medium' para dispositivos móbeis ou tablets de pequeno tamaño e 'medium' para tablets en xeral. Podemos tamén escoller a disposición en filas e columnas ou ben deixalas por defecto en auto.
 
-[[images/Configuracion.acceso.ao.canal.inferior.jpg]
+<p align="center">[[images/Configuracion.acceso.ao.canal.inferior.jpg]]</p>
 
 Finalmente pulsamos no icono de gardar configuración (imaxe dun disquete) e xa podemos empezar a configurar os botóns dentro do noso canal.
 
