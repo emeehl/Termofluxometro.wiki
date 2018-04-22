@@ -50,9 +50,17 @@ Finalmente pulsamos no icono de gardar configuración (imaxe dun disquete) e xa 
 
 ### Configurar botóns de ordes e paneis de información.
 
-Imos configurar MQTT Dash para recibir temperaturas e valores de transmitancia, así como botóns para ordes. Un exemplo do aspecto final é o da imaxe a seguir.
+Imos configurar MQTT Dash para recibir temperaturas e valores de transmitancia, así como botóns para ordes. Un exemplo do aspecto final é o da imaxe a seguir. Para chegar a facer isto temos que premer primeiro no canal que acabamos de crear e a continuación engadir novos botóns premendo na esquina superior dereita (icono de tres puntos verticais) e seleccionando 'add'.
 
 <p align="center">[[images/Aspecto.xeral.MQTT.Dash.jpg]]</p>
+
+#### Configuracion do botón on/off
+
+Este vai ser un botón que se activará ou desactivará ao pulsar. Seleccionaremos por tanto 'switch/botton' no tipo de elemento. A continuación accederemos a un novo menú, no que configuraremos tanto co canal ao que accede, como as accións que realiza o botón. As dúas imaxes seguintes son autoexplicativas. Non debemos esquecer gardar os cambios ao rematar.
+
+<p align="center">[[images/Boton.on.of.ordes.jpg]]</p>
+<p align="center">[[images/Boton.on.of.canal.jpg]]</p>
+
 
 
 
