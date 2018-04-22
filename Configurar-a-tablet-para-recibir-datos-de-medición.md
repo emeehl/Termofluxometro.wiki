@@ -48,9 +48,11 @@ O resto das opcións podémolas deixar por defecto. Podemos decidir neste moment
 
 Finalmente pulsamos no icono de gardar configuración (imaxe dun disquete) e xa podemos empezar a configurar os botóns dentro do noso canal.
 
-### Configurar botón de encendido/pausa
+### Configurar botóns de ordes e paneis de información.
 
-Para configurar 
+Imos configurar MQTT Dash para recibir temperaturas e valores de transmitancia, así como botóns para ordes. Un exemplo do aspecto final é o da imaxe a seguir.
+
+<p align="center">[[images/Configuracion.acceso.ao.canal.inferior.jpg]]</p>
 
 
 
