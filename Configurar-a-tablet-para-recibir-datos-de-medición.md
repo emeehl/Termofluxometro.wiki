@@ -60,7 +60,7 @@ Este vai ser un botón que se activará ou desactivará ao pulsar. Seleccionarem
 
 <p align="center">[[images/Boton.on.off.canal.jpg]]</p>
 
-<p align="center">[[images/Boton.on.of.ordes.jpg]]</p>
+<p align="center">[[images/Boton.on.off.ordes.jpg]]</p>
 
 
 
