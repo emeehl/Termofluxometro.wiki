@@ -46,7 +46,7 @@ O resto das opcións podémolas deixar por defecto. Podemos decidir neste moment
 
 Finalmente pulsamos no icono de gardar configuración (imaxe dun disquete) e xa podemos empezar a configurar os botóns dentro do noso canal.
 
-<p align="center">[[images/Configuracion.acceso.ao.canal.superior.jpg]] [[images/Configuracion.acceso.ao.canal.inferior.jpg]]</p>
+<p align="center">[[images/Configuracion.acceso.ao.canal.superior.jpg images/Configuracion.acceso.ao.canal.inferior.jpg]]</p>
 
 
 
