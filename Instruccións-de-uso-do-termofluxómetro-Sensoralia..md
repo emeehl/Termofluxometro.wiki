@@ -25,10 +25,10 @@ O sensor exterior pode ter un ou varios DS18b20 conectados (vanse tratar como va
 Por outra banda, é recomendable asegurar o contacto térmico entre os sensores e a parede, empregando algún tipo de masilla adhesiva que asegure que o sensor permanecerá pegado todo o tempo necesario e que mellore o contacto térmico. Pódese empregar para isto masillas estilo Blu-tack.
 
 Na seguinte imaxe pódense ver os elementos que constitúen o termofluxómetro:
-: (a) sensor exterior (dereita)
-: (b) unidade de proceso (Raspberry Pi, centro)
-: (c) sensor interior (esquerda)
-: (d) dispositivo Android (abaixo)
+(a) sensor exterior (dereita)
+(b) unidade de proceso (Raspberry Pi, centro)
+(c) sensor interior (esquerda)
+(d) dispositivo Android (abaixo)
 
 <p align="center">[[images/Elementos.termofluxometro.jpg]]</p>
 
