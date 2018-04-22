@@ -70,6 +70,14 @@ Para configurar a recepción de temperaturas ambiente tanto exterior como interi
 <p align="center">[[images/Temp.exterior.jpg]]</p>
 <p align="center">[[images/Temp.interior.jpg]]</p>
 
+#### Configuracion de recepción de U-valor minutal e dezminutal
+
+Igual que no caso anterior, seleccionaremos engadir paneis de texto, aínda que nesta ocasión lles engadiremos un arco semicircular para indicar cal é a porcentaxe do máximo valor que se mostra en cada momento.
+
+Para configurar o panel que mostra os valores medios en cada minuto pódese seguir as seguintes imaxes.
+
+<p align="center">[[images/Resultados.1min.jpg]]</p>
+<p align="center">[[images/Resultados.1min.display.jpg]]</p>
 
 
 
