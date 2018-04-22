@@ -24,6 +24,14 @@ O sensor exterior pode ter un ou varios DS18b20 conectados (vanse tratar como va
 
 Por outra banda, é recomendable asegurar o contacto térmico entre os sensores e a parede, empregando algún tipo de masilla adhesiva que asegure que o sensor permanecerá pegado todo o tempo necesario e que mellore o contacto térmico. Pódese empregar para isto masillas estilo Blu-tack.
 
+Na seguinte imaxe pódense ver os elementos que constitúen o termofluxómetro:
+: (a) sensor exterior (dereita)
+: (b) unidade de proceso (Raspberry Pi, centro)
+: (c) sensor interior (esquerda)
+: (d) dispositivo Android (abaixo)
+
+<p align="center">[[images/Elementos.termofluxometro.jpg]]</p>
+
 ### Habilitar a recepción de temperaturas.
 Para que tanto o sensor interior como o exterior funcionen, só é preciso que a batería estea conectada e teña algo de carga. O script cárgase inmediatamente e empeza a enviar temperaturas. Por outra banda, aínda que se acabe de encender a Raspberry, non vai xestionar as temperaturas até que se lle indique dende un dispositivo externo como unha tablet ou un teléfono móbil. O dispositivo externo debe habilitarse na rede da Raspberry Pi para poder controlala. Na imaxe seguinte móstrase un exemplo de app android que habilita o script e recibe periodicamente os valores-U.
 
