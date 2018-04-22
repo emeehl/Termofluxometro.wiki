@@ -74,10 +74,28 @@ Para configurar a recepción de temperaturas ambiente tanto exterior como interi
 
 Igual que no caso anterior, seleccionaremos engadir paneis de texto, aínda que nesta ocasión lles engadiremos un arco semicircular para indicar cal é a porcentaxe do máximo valor que se mostra en cada momento.
 
-Para configurar o panel que mostra os valores medios en cada minuto pódese seguir as seguintes imaxes.
+Para configurar o panel que mostra os valores medios en cada minuto pódese seguir as seguintes imaxes. O canal no que escoita é 'emeehl/transmitancia/resultados/minutal'
 
 <p align="center">[[images/Resultados.1min.jpg]]</p>
 <p align="center">[[images/Resultados.1min.display.jpg]]</p>
+
+Para o caso dos valores correspondentes a 10 minutos, faise o mesmo coa diferenza de que o canal é 'emeehl/transmitancia/resultados/10minutal'.
+
+<p align="center">[[images/Resultados.10min.canal.jpg]]</p>
+<p align="center">[[images/Resultados.10min.display.jpg]]</p>
+
+#### Configuracion de recepción de valor medio global
+
+Para obter o valor medio calculado até o momento, temos que dotar de interactividade o novo panel. Para empezar creamos un panel como os dous anteriores. As seguintes imaxes ilustran a configuración. O canal que escoita é 'emeehl/transmitancia/resultados/resume'.
+
+<p align="center">[[images/Resultados.resume.canal.jpg]]</p>
+<p align="center">[[images/Resultados.resume.display.jpg]]</p>
+
+A continuación, para dotar ao panel de interactividade, debemos engadir unha orde javascript. Para iso imos abaixo da pantalla e prememos en 'On Tap'. Aí nos aparecerá unha nova pantalla na que escribiremos o texto 'app.publish('emeehl/transmitancia/ordes', 'enviarResume', false, 0)'. Ilústrase nas imaxes inferiores.
+
+<p align="center">[[images/Resultados.resume.ontap.jpg]]</p>
+<p align="center">[[images/Resultados.resume.ontap.codigo.jpg]]</p>
+
 
 
 
