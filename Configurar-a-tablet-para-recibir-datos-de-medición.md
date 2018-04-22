@@ -52,7 +52,7 @@ Finalmente pulsamos no icono de gardar configuración (imaxe dun disquete) e xa 
 
 Imos configurar MQTT Dash para recibir temperaturas e valores de transmitancia, así como botóns para ordes. Un exemplo do aspecto final é o da imaxe a seguir.
 
-<p align="center">[[images/Configuracion.acceso.ao.canal.inferior.jpg]]</p>
+<p align="center">[[images/Aspecto.xeral.MQTT.Dash.jpg]]</p>
 
 
 
