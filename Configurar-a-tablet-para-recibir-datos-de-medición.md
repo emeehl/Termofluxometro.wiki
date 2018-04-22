@@ -1,1 +1,41 @@
-.
+## Configurar a tablet para recibir datos de medición
+
+### Descargar a app MQTT Dash
+Na Play Store de Android hai dispoñibles varias apps que nos permiten acceder aos canais MQTT que proporciona o software instalado na Raspberry Pi. Entre as máis salientables están MQTT Dash, Linear MQTT Dashboard e IoT MQTT Panel. Nós imos instalar e configurar a primeira delas.
+
+Por tanto, antes de seguir é preciso instalar na tablet ou móbil a aplicación MQTT Dash. Unha vez feito isto xa podemos empezar a configurar a mesma.
+
+### Conectar a tablet á rede da Raspberry Pi
+
+O elemento central do termofluxómetro é a Raspberry Pi, que se encarga de recibir os datos dos sensores de temperatura, procesalos e emitir os resultados de U-valor. Para xestionar o fluxo de información, a Raspi xenera unha rede wifi propia á que se debe conectar calquera dispositivo que queira emitir ou recibir información. No caso da tablet é necesario seleccionar entre as wifis dispoiñibles, a que ten como SSID 'RaspiWiFi' e loguearse coa chave 'P4ssw0rd' (ambas sen aspas).
+
+Unha vez logueados na rede da Raspi e con todos os elementos encendidos, debemos configurar a app. Isto só é preciso facelo unha vez.
+
+### Canais xerados pola Raspberry do termofluxómetro.
+
+O servidor MQTT instalado na Raspi xestiona unha serie de canais para enviar ordes e recibir información. O principal canal é 'emeehl/transmitancia', que á súa vez dispón dos seguintes canais de recepción de información:
+ 
+* Temperatura ambiente exterior: 'emeehl/transmitancia/SensorExterior/Ambiente'
+* Temperatura parede exterior: 'emeehl/transmitancia/SensorExterior/Parede'
+* Temperatura ambiente interior: 'emeehl/transmitancia/SensorInterior/Ambiente'
+* Temperatura parede interior: 'emeehl/transmitancia/SensorInterior/Parede'
+
+destes catro canais somente son necesarios o primeiro e os dous últimos. Aparte dos canais de recepcion de información, existe  outro canal para enviar os resultados, que á súa vez se dividen en:
+
+* Resultados relativos ao último minuto: 'emeehl/transmitancia/resultados/minutal'
+* Resultados relativos aos últimos dez minutos: 'emeehl/transmitancia/resultados/dezminutal'
+* Resultados instantáneos: 'emeehl/transmitancia/resultados/instantaneo'
+* Resultados do conxunto de datos até o momento: 'emeehl/transmitancia/resultados/resume'
+
+Para interaccionar coa unidade de control e recibir datos nestes catro canais, é necesario enviar ordes ao canal disposto para iso:
+
+* Ordes: 'emeehl/transmitancia/ordes'
+
+as posibles ordes son: 'recibir', 'pausar', 'enviar', 'enviar1min', 'enviar10min', 'enviarResume', 'enviarInst'. Veremos enseguida como configurar a aplicación MQTT Dash.
+
+
+
+
+
+
+
