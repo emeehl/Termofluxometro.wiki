@@ -5,7 +5,9 @@ Cando dous corpos se atopan a diferentes temperaturas prodúcese un fluxo de cal
 
 O intercambio e calor ten lugar por medio de tres procesos distintos:
 * Radiación. Calquera corpo, polo feito de estar a unha determinada temperatura, emite radiación electromagnética (EM). A intensidade da radiación EM depende da temperatura, así como a súa lonxitude de onda. En xeral, para temperaturas relativamente baixas podemos considerar que a maior parte da intensidade de radiación está no rango do infravermello (IR polas súas siglas en inglés). Para temperaturas elevadas pode chegar a emitir intensidades apreciables no rango da luz visible.
+
 *Convección. Esta forma de transferencia de calor é característica dos fluídos (gases e líquidos) e consiste en correntes dentro dos mesmos, debidas ás diferencias de densidade causadas polo gradiente de temperaturas. Estes fluxos de fluído son as correntes convectivas e conforme desprazan o líquido ou gas intercambian calor, reducindo o gradiente de temperaturas até acadar o equilibrio.
+
 *Conducción. É característica dos sólidos e consiste en que ao por en contacto dous sólidos a distinta temperatura, establécese unha transferencia de enerxía térmica cara as rexións máis cercanas e que depende das características físicas e estructurais de ambos sólidos. Os corpos que mellor deixan pasar a enerxía son bos conductores térmicos e caracterízanse por unha baixa conductividade térmica.
 
 ### Transmitancia térmica.
